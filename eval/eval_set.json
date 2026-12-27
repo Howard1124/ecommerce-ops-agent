@@ -1,0 +1,12 @@
+[
+  {"id": "Q01", "query": "送達 3 天可以退貨嗎", "expected_section": "退換貨規範 (P-01)"},
+  {"id": "Q02", "query": "送達 12 天原則上能退貨嗎", "expected_section": "退換貨規範 (P-01)"},
+  {"id": "Q03", "query": "七天鑑賞期退貨要保持什麼狀態", "expected_section": "退換貨規範 (P-01)"},
+  {"id": "Q04", "query": "執行退款需要誰確認", "expected_section": "退款與折讓規範 (P-02)"},
+  {"id": "Q05", "query": "折讓與退款要留什麼紀錄", "expected_section": "退款與折讓規範 (P-02)"},
+  {"id": "Q06", "query": "庫存低於 10 件怎麼處理", "expected_section": "庫存與補貨規範 (P-03)"},
+  {"id": "Q07", "query": "商品庫存充足可以出貨嗎", "expected_section": "庫存與補貨規範 (P-03)"},
+  {"id": "Q08", "query": "超過七天退貨要找誰審核", "expected_section": "退換貨規範 (P-01)"},
+  {"id": "Q09", "query": "補貨提醒的門檻是多少", "expected_section": "庫存與補貨規範 (P-03)"},
+  {"id": "Q10", "query": "高風險退款操作有沒有審批門檻", "expected_section": "退款與折讓規範 (P-02)"}
+]

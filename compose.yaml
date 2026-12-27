@@ -1,0 +1,7 @@
+services:
+  ops-agent:
+    build: .
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: python eval/run_eval.py --mode after
